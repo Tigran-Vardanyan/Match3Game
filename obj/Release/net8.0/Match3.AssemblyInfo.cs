@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Match3")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6d4bd40f9832afabc9657b228ac25e0e7031a7cc")]
 [assembly: System.Reflection.AssemblyProductAttribute("Match3")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Match3")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
